@@ -1,0 +1,7 @@
+# Copy this next to the platform's deploy/docker-compose.yml. Docker Compose
+# reads both files by itself. It lets the web server see the website's files,
+# read only.
+services:
+  caddy:
+    volumes:
+      - ./website:/srv/website:ro

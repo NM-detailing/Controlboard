@@ -1,0 +1,27 @@
+{
+  "name": "Control Board",
+  "websiteUrl": "https://yourdomain.com",
+  "appUrl": "https://app.yourdomain.com",
+  "contactEmail": "",
+  "checkoutLive": false,
+  "refundRule": "major-bug",
+  "refundDays": 7,
+  "prepaidMonths": 3,
+  "plans": [
+    { "key": "solo", "name": "Solo", "tagline": "One person running the whole business.", "monthly": 79, "people": 1, "texts": 150, "tools": ["crm", "bookingEngine", "invoicingAndLedger"] },
+    { "key": "crew", "name": "Crew", "tagline": "You, plus people who help you get it done.", "monthly": 129, "people": 5, "texts": 400, "tools": ["crm", "bookingEngine", "invoicingAndLedger", "staffManagement", "adControl"] },
+    { "key": "company", "name": "Company", "tagline": "A full team with schedules, hours and ads to manage.", "monthly": 199, "people": 15, "texts": 1000, "tools": ["crm", "bookingEngine", "invoicingAndLedger", "staffManagement", "adControl", "apiAccess"] },
+    { "key": "custom", "name": "Build your own", "tagline": "A base price, plus only the tools you want.", "monthly": 59, "people": 3, "texts": 100, "tools": [] }
+  ],
+  "toolPrices": { "crm": 15, "bookingEngine": 15, "invoicingAndLedger": 20, "staffManagement": 30, "adControl": 35, "apiAccess": 15 },
+  "releaseChecks": [
+    { "on": true, "title": "It has to build cleanly", "text": "Automatic checks read all of the code. If one tool reaches into another tool's records, the build stops." },
+    { "on": true, "title": "More than 200 tests run against a real database", "text": "They cover sign-in, booking, invoices, pay, refunds and the wall between businesses. One failure and the version doesn't go out." },
+    { "on": true, "title": "We try to break in", "text": "A script signs in as one made-up business and tries 27 ways to reach another one's records. All 27 have to be refused." },
+    { "on": true, "title": "We check it from the outside", "text": "A second script visits the running system like a stranger would. It sends fake payment messages, knocks on private pages and checks the encryption settings." },
+    { "on": true, "title": "A backup comes first", "text": "Before an update, an encrypted backup is made, so there is a way back." },
+    { "on": false, "title": "Outside parts are checked for known problems", "text": "The building blocks we use from others are compared with public lists of security problems." },
+    { "on": false, "title": "Nobody can publish a password by accident", "text": "Every change is scanned for keys and passwords before it's accepted." },
+    { "on": false, "title": "It runs on a practice server first", "text": "Each version runs on a separate server with made-up data before it reaches yours." }
+  ]
+}

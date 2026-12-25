@@ -1,62 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Choose a plan | Control Board</title>
-<meta name="description" content="Three plans or build your own. Pick one, answer four quick questions and try the demo right away. No account and no card needed to look.">
-<link rel="canonical" href="https://yourdomain.com/get-started.html">
-<meta property="og:title" content="Choose a plan | Control Board">
-<meta property="og:description" content="Three plans or build your own. Pick one, answer four quick questions and try the demo right away. No account and no card needed to look.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://yourdomain.com/get-started.html">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<script src="assets/head.js"></script>
-<script src="assets/config.js" defer></script>
-<script src="assets/demo.js" defer></script>
-<script src="assets/app.js" defer></script>
-</head>
-<body data-page="get-started">
-<a class="skip" href="#main">Skip to the page</a>
-<header class="top"><div class="wrap">
-<a class="brand" href="index.html"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#ffc72c"/><path d="M7 8h8v7H7zM17 8h8v7h-8zM7 17h8v7H7z" fill="#15202b"/><path d="M17 17h8v7h-8z" fill="#d93a22"/></svg>Control Board</a>
-<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="showroom.html">Showroom</a><a href="mobile.html">Mobile</a><a href="stationary.html">Fixed location</a><a href="security.html">Security</a><a href="questions.html">Questions</a><a class="btn sm" href="get-started.html">Get started</a></nav>
-</div></header>
-<main id="main">
+<!-- title: Choose a plan | {{name}} -->
+<!-- description: Three plans or build your own. Pick one, answer four quick questions and try the demo right away. No account and no card needed to look. -->
 <section class="sun band tight"><div class="wrap stack"><h1>Pick a plan, then try it</h1><p class="lead">Choosing one doesn't commit you to anything. It only tells the demo which tools to show, and you can switch later.</p></div></section>
 <section class="band tight"><div class="wrap">
-<div class="plans"><div class="plan"><h3>Solo</h3><p class="soft">One person running the whole business.</p>
-<p><span class="price">$79<small> a month</small></span><br><span class="soft small">$237 today for the first 3 months</span></p>
-<div class="stack"><ul class="plain"><li>Customers and leads</li><li>Booking and calendar</li><li>Money</li></ul><p class="soft small">1 person. 150 texts a month once texting is approved.</p></div>
-<a class="btn" href="survey.html?plan=solo" data-carry>Try Solo</a></div><div class="plan"><h3>Crew</h3><p class="soft">You, plus people who help you get it done.</p>
-<p><span class="price">$129<small> a month</small></span><br><span class="soft small">$387 today for the first 3 months</span></p>
-<div class="stack"><ul class="plain"><li>Customers and leads</li><li>Booking and calendar</li><li>Money</li><li>Team</li><li>Ads</li></ul><p class="soft small">Up to 5 people. 400 texts a month once texting is approved.</p></div>
-<a class="btn" href="survey.html?plan=crew" data-carry>Try Crew</a></div><div class="plan"><h3>Company</h3><p class="soft">A full team with schedules, hours and ads to manage.</p>
-<p><span class="price">$199<small> a month</small></span><br><span class="soft small">$597 today for the first 3 months</span></p>
-<div class="stack"><ul class="plain"><li>Customers and leads</li><li>Booking and calendar</li><li>Money</li><li>Team</li><li>Ads</li><li>Website connection</li></ul><p class="soft small">Up to 15 people. 1,000 texts a month once texting is approved.</p></div>
-<a class="btn" href="survey.html?plan=company" data-carry>Try Company</a></div></div>
-<form class="build" id="build" action="survey.html" method="get"><div><h2>Build your own</h2><p class="soft">$59 base, plus $15 or more for each tool. For 3 people, with 100 texts a month once texting is approved.</p><input type="hidden" name="plan" value="custom"><div class="ticks"><label class="opt"><input type="checkbox" name="m" id="m-crm" value="crm" checked><span>Customers and leads</span><span class="p">+$15</span></label><label class="opt"><input type="checkbox" name="m" id="m-bookingEngine" value="bookingEngine"><span>Booking and calendar</span><span class="p">+$15</span></label><label class="opt"><input type="checkbox" name="m" id="m-invoicingAndLedger" value="invoicingAndLedger"><span>Money</span><span class="p">+$20</span></label><label class="opt"><input type="checkbox" name="m" id="m-staffManagement" value="staffManagement"><span>Team</span><span class="p">+$30</span></label><label class="opt"><input type="checkbox" name="m" id="m-adControl" value="adControl"><span>Ads</span><span class="p">+$35</span></label><label class="opt"><input type="checkbox" name="m" id="m-apiAccess" value="apiAccess"><span>Website connection</span><span class="p">+$15</span></label></div></div>
-<div class="sum"><p>Your price</p><p><span class="price" id="b-month">$74</span> a month</p><p id="b-today">$222 today for the first 3 months</p><p id="b-hint" role="status"></p><button class="btn" type="submit">Try this set</button></div></form>
+{{plansFull}}
+{{buildYourOwn}}
 </div></section>
 <section class="band mist"><div class="wrap"><div class="head"><h2>Side by side</h2></div>
-<table class="mid-cols"><thead><tr><th>&nbsp;</th><th>Solo</th><th>Crew</th><th>Company</th></tr></thead><tbody><tr><th scope="row">Customers and leads</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr><tr><th scope="row">Booking and calendar</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr><tr><th scope="row">Money</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr><tr><th scope="row">Team</th><td class="dash">No</td><td class="yes">Yes</td><td class="yes">Yes</td></tr><tr><th scope="row">Ads</th><td class="dash">No</td><td class="yes">Yes</td><td class="yes">Yes</td></tr><tr><th scope="row">Website connection</th><td class="dash">No</td><td class="dash">No</td><td class="yes">Yes</td></tr>
-<tr><th scope="row">People included</th><td>1</td><td>5</td><td>15</td></tr><tr><th scope="row">Texts a month</th><td>150</td><td>400</td><td>1,000</td></tr><tr><th scope="row">Import, export and help</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr></tbody></table>
+{{compare}}
 </div></section>
 <section class="band"><div class="wrap two"><div class="stack"><h2>Not sure which?</h2><p>If it's only you, start with Solo. If anybody helps you, even one day a week, Crew has the time clock and pay records. Company is for more than five people.</p><p>Nothing is lost if you outgrow a plan. Your records stay where they are when a tool is added or taken away.</p></div>
-<div class="stack"><h2>What you pay, and when</h2><ul class="plain"><li>Today: the first 3 months together.</li><li>After that: the monthly price, on the same card, until you cancel.</li><li>We email you at least 7 days before the first monthly charge.</li><li>You cancel online yourself, and keep access until the end of what you've paid for.</li></ul><p><a href="terms.html">Read the purchase terms</a></p></div></div></section>
-
-</main>
-<footer><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="index.html"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#ffc72c"/><path d="M7 8h8v7H7zM17 8h8v7h-8zM7 17h8v7H7z" fill="#15202b"/><path d="M17 17h8v7h-8z" fill="#d93a22"/></svg>Control Board</a><p class="soft">One board for businesses that work by the job, the visit or the appointment.</p></div>
-<div><h2>Look around</h2><ul><li><a href="showroom.html">Showroom</a></li><li><a href="mobile.html">For mobile businesses</a></li><li><a href="stationary.html">For fixed locations</a></li><li><a href="how-it-works.html">After you sign up</a></li></ul></div>
-<div><h2>Start</h2><ul><li><a href="get-started.html">Plans and prices</a></li><li><a href="survey.html">Tailor the demo</a></li><li><a href="demo.html">Open the demo</a></li><li><a href="https://app.yourdomain.com/login" rel="noopener">Customer sign-in</a></li></ul></div>
-<div><h2>Straight answers</h2><ul><li><a href="questions.html">Questions</a></li><li><a href="security.html">Security</a></li><li><a href="terms.html">Purchase terms</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
-</div>
-<p class="fine">All people, businesses and numbers in the demo are made up. This website sets no cookies and has no trackers.</p>
-</div></footer>
-</body>
-</html>
+<div class="stack"><h2>What you pay, and when</h2><ul class="plain"><li>Today: the first {{prepaidMonths}} months together.</li><li>After that: the monthly price, on the same card, until you cancel.</li><li>We email you at least 7 days before the first monthly charge.</li><li>You cancel online yourself, and keep access until the end of what you've paid for.</li></ul><p><a href="terms.html">Read the purchase terms</a></p></div></div></section>

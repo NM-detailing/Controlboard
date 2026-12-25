@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{headExtra}}
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/head.js"></script>
+<script src="assets/config.js" defer></script>
+<script src="assets/demo.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="{{page}}">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">{{favicon}}{{name}}</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main">{{nav}}<a class="btn sm" href="get-started.html">Get started</a></nav>
+</div></header>
+<main id="main">
+{{body}}
+</main>
+<footer><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="index.html">{{favicon}}{{name}}</a><p class="soft">One board for businesses that work by the job, the visit or the appointment.</p></div>
+<div><h2>Look around</h2><ul><li><a href="showroom.html">Showroom</a></li><li><a href="mobile.html">For mobile businesses</a></li><li><a href="stationary.html">For fixed locations</a></li><li><a href="how-it-works.html">After you sign up</a></li></ul></div>
+<div><h2>Start</h2><ul><li><a href="get-started.html">Plans and prices</a></li><li><a href="survey.html">Tailor the demo</a></li><li><a href="demo.html">Open the demo</a></li><li><a href="{{appUrl}}/login" rel="noopener">Customer sign-in</a></li></ul></div>
+<div><h2>Straight answers</h2><ul><li><a href="questions.html">Questions</a></li><li><a href="security.html">Security</a></li><li><a href="terms.html">Purchase terms</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+</div>
+<p class="fine">All people, businesses and numbers in the demo are made up. This website sets no cookies and has no trackers.</p>
+</div></footer>
+</body>
+</html>
