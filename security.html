@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How your records are protected | Control Board</title>
+<meta name="description" content="How Control Board keeps each business's records apart, what is encrypted and what isn't, and what every new version has to pass before customers get it.">
+<link rel="canonical" href="https://yourdomain.com/security.html">
+<meta property="og:title" content="How your records are protected | Control Board">
+<meta property="og:description" content="How Control Board keeps each business's records apart, what is encrypted and what isn't, and what every new version has to pass before customers get it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourdomain.com/security.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/head.js"></script>
+<script src="assets/config.js" defer></script>
+<script src="assets/demo.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="security">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#ffc72c"/><path d="M7 8h8v7H7zM17 8h8v7h-8zM7 17h8v7H7z" fill="#15202b"/><path d="M17 17h8v7h-8z" fill="#d93a22"/></svg>Control Board</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="showroom.html">Showroom</a><a href="mobile.html">Mobile</a><a href="stationary.html">Fixed location</a><a href="security.html" aria-current="page">Security</a><a href="questions.html">Questions</a><a class="btn sm" href="get-started.html">Get started</a></nav>
+</div></header>
+<main id="main">
+<section class="hero pic"><div class="wrap grid"><div class="copy"><h1>Your customer list stays yours</h1><p class="lead">Many businesses share this system, and none of them can see into another. This page explains how that works, in words you can check.</p></div><div class="art"><svg viewBox="0 0 420 320" role="img" aria-label="Three businesses side by side, each behind its own locked door">
+<rect x="10" y="40" width="400" height="270" rx="6" fill="#fff"/><path d="M10 46a6 6 0 0 1 6-6h388a6 6 0 0 1 6 6v18H10z" fill="var(--ink)"/>
+<g><rect x="28" y="84" width="112" height="206" fill="var(--red)"/><rect x="38" y="94" width="92" height="80" fill="#fff" opacity=".16"/><rect x="38" y="186" width="92" height="94" fill="#fff" opacity=".16"/><rect x="56" y="146" width="56" height="50" rx="7" fill="var(--sun)"/><path d="M68 146v-14a16 16 0 0 1 32 0v14" fill="none" stroke="var(--sun)" stroke-width="9"/><path d="M84 164v14" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/></g><g><rect x="154" y="84" width="112" height="206" fill="var(--blue)"/><rect x="164" y="94" width="92" height="80" fill="#fff" opacity=".16"/><rect x="164" y="186" width="92" height="94" fill="#fff" opacity=".16"/><rect x="182" y="146" width="56" height="50" rx="7" fill="var(--sun)"/><path d="M194 146v-14a16 16 0 0 1 32 0v14" fill="none" stroke="var(--sun)" stroke-width="9"/><path d="M210 164v14" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/></g><g><rect x="280" y="84" width="112" height="206" fill="var(--ink)"/><rect x="290" y="94" width="92" height="80" fill="#fff" opacity=".16"/><rect x="290" y="186" width="92" height="94" fill="#fff" opacity=".16"/><rect x="308" y="146" width="56" height="50" rx="7" fill="var(--sun)"/><path d="M320 146v-14a16 16 0 0 1 32 0v14" fill="none" stroke="var(--sun)" stroke-width="9"/><path d="M336 164v14" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/></g>
+</svg></div></div></section>
+<section class="band"><div class="wrap two"><div class="stack"><h2>Three locks on every record</h2><p>Every time anyone opens a record, three separate checks ask the same question: does this belong to the business that's signed in? Each one works without the other two, so one mistake can't open the door.</p><p>Try it. Switch a lock off, as if a programmer had made a mistake, and then ask for the shop next door's customers.</p><button class="btn" type="button" id="break-in">Ask for next door's customers</button><p class="say-ok" id="break-result" role="status"></p></div>
+<div class="locks" id="locks">
+<div class="lock"><h3>The app asks only for your records</h3><label class="switch"><input type="checkbox" id="lock-0" checked>Working</label><p>Your business is added to every question the app puts to the database.</p></div>
+<div class="lock"><h3>The database checks every row</h3><label class="switch"><input type="checkbox" id="lock-1" checked>Working</label><p>Rows from another business don't exist as far as your session is concerned, whatever was asked.</p></div>
+<div class="lock"><h3>Records can't be tied to another business</h3><label class="switch"><input type="checkbox" id="lock-2" checked>Working</label><p>A booking can only belong to a customer of the same business. The database refuses anything else.</p></div>
+</div></div></section>
+<section class="band mist"><div class="wrap"><div class="head"><h2>What's encrypted, and what that means</h2></div>
+<table class="stacked"><thead><tr><th>What</th><th>How it's protected</th></tr></thead><tbody>
+<tr><th scope="row">Everything between you and us</th><td>Travels over TLS 1.3, the current standard. Browsers are told to refuse an unencrypted connection.</td></tr>
+<tr><th scope="row">Backups</th><td>Made every day and encrypted before they're written. The key that opens them isn't kept on the server.</td></tr>
+<tr><th scope="row">Passwords</th><td>You don't need one, because you sign in with an emailed link that works once. If you set one anyway, only a one-way scramble of it is stored.</td></tr>
+<tr><th scope="row">Access to your ad accounts</th><td>Encrypted with a key that isn't in the database.</td></tr>
+<tr><th scope="row">Card and bank numbers</th><td>We don't have them. They're typed on Stripe's pages, and our database has no place for them.</td></tr>
+</tbody></table>
+<p class="know"><b>What encryption can't do.</b> To send a reminder or draw your calendar, the app has to be able to read your records while it works. That's true of any booking or invoicing service. It's why the locks above matter as much as the encryption does.</p></div></section>
+<section class="band"><div class="wrap"><div class="head"><h2>What every new version has to pass</h2><p class="lead soft">Changed code doesn't go straight to customers. Each version goes through these checks, and one failure stops it.</p></div>
+<ol class="time"><li><b>It has to build cleanly</b><div><p>Automatic checks read all of the code. If one tool reaches into another tool&#39;s records, the build stops.</p></div></li><li><b>More than 200 tests run against a real database</b><div><p>They cover sign-in, booking, invoices, pay, refunds and the wall between businesses. One failure and the version doesn&#39;t go out.</p></div></li><li><b>We try to break in</b><div><p>A script signs in as one made-up business and tries 27 ways to reach another one&#39;s records. All 27 have to be refused.</p></div></li><li><b>We check it from the outside</b><div><p>A second script visits the running system like a stranger would. It sends fake payment messages, knocks on private pages and checks the encryption settings.</p></div></li><li><b>A backup comes first</b><div><p>Before an update, an encrypted backup is made, so there is a way back.</p></div></li></ol></div></section>
+<section class="band mist"><div class="wrap two"><div class="stack"><h2>Who can see your records</h2><ul class="plain"><li>You and the people you invite. Employees see only their own shifts, hours and pay.</li><li>Our own admin screens show how much a workspace is used, not what's in it.</li><li>The help assistant looks things up in help articles. It can't see your records, and nothing you type goes to an AI service.</li><li>We don't sell your data or your customers' data.</li></ul></div>
+<div class="stack"><h2>Your part</h2><ul class="plain"><li>Switch on two-step sign-in under your account.</li><li>Give each person their own sign-in, and switch it off the day they leave.</li><li>Look after your email. Whoever can read it can ask for a sign-in link.</li></ul>
+<p class="soft">No system is unbreakable, and we hold no outside security certificate. If that changes, this page will say who checked us and when.</p></div></div></section>
+<section class="band sun tight"><div class="wrap next"><div class="stack"><h2>Still have a question about your data?</h2><p>The answers page has the short versions.</p></div><a class="btn wide" href="questions.html">Read the answers</a></div></section>
+
+</main>
+<footer><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="index.html"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#ffc72c"/><path d="M7 8h8v7H7zM17 8h8v7h-8zM7 17h8v7H7z" fill="#15202b"/><path d="M17 17h8v7h-8z" fill="#d93a22"/></svg>Control Board</a><p class="soft">One board for businesses that work by the job, the visit or the appointment.</p></div>
+<div><h2>Look around</h2><ul><li><a href="showroom.html">Showroom</a></li><li><a href="mobile.html">For mobile businesses</a></li><li><a href="stationary.html">For fixed locations</a></li><li><a href="how-it-works.html">After you sign up</a></li></ul></div>
+<div><h2>Start</h2><ul><li><a href="get-started.html">Plans and prices</a></li><li><a href="survey.html">Tailor the demo</a></li><li><a href="demo.html">Open the demo</a></li><li><a href="https://app.yourdomain.com/login" rel="noopener">Customer sign-in</a></li></ul></div>
+<div><h2>Straight answers</h2><ul><li><a href="questions.html">Questions</a></li><li><a href="security.html">Security</a></li><li><a href="terms.html">Purchase terms</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+</div>
+<p class="fine">All people, businesses and numbers in the demo are made up. This website sets no cookies and has no trackers.</p>
+</div></footer>
+</body>
+</html>
